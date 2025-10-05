@@ -1,0 +1,10 @@
+declare function fruites1<T>(name: T): T;
+declare let onlyFruit: string;
+declare let onlyNum: number;
+declare let onlyBoolean: boolean;
+declare function fruites(name: any): any;
+declare let onlyFruitt: any;
+declare let onlyNumm: any;
+declare let onlyBooleann: any;
+declare function users23<T>(data: T): T;
+declare let userColllection: number[];

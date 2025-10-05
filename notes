@@ -1,0 +1,421 @@
+TYPESCRIPT 
+
+            // Episode # 01
+
+Q: what is TYPESCRIPT?
+
+* Better version of javascript
+* with more features
+
+* TYPESCRIPT is superset of javascript
+* All features of javascript
+* And extra features and functionality
+
+Benifits of Typescript.
+* Static typing or define data type
+* improved code maintainability
+* Advance features
+* code Quality
+
+Important TS Features
+* Define Data Type
+* Interfaces
+* Decorators
+* Generics
+* Namespace
+* Type interfaces
+* Advance Features
+* Code Quality
+* Etc
+
+Prerequisite
+* A basic understanding of javascript
+
+
+                 // Episode # 02
+
+
+Installation and Setup
+* Download and install node   
+// npm install typescript --save-dev 
+// js ki file create karny ka liya ya command run karna paray ga "npx tsc app.ts"
+// jb hm ya terminal ma laga da ga to ya automatic compile karta rahy ga jo bh changes hogi "npx tsc app.ts --watch" 
+* Make project folder
+* Install typescript
+* Create typescript file
+* Generate javacript file with typescript Compiler
+* Interview question
+
+                  // Episode # 03
+
+Data Types in TypeScript
+ak variale m kis type ka data store ha osay data type bola jata ha.
+
+Categories:
+* Primitive Types --> number, string, boolean, null, undefined, bigint, symbol
+* Object Types --> Array, Tuple, Object
+* Special Types --> Union, Intersection, Type Alias, Enum, Literal Types
+* Advanced Types
+* Function Types
+
+                   // Episode # 04
+
+Number Data Type
+
+* Apply number data type
+* Redeclare issue
+* How to Add number with data type
+* How to use binary and hexadecimal numbers
+* Convert string to number
+* Type inference with number
+* Decimal with number data type
+
+                   // Episode # 05
+
+String and Boolean
+
+* Apply string data type 
+* Ways to define string 
+* Convert in string data type
+* Apply boolean data type
+* Possible boolean values
+* Inference and declaration issues
+* Run with html file
+
+                  // Episode # 06
+
+Null And Undefined
+
+* What is Null Data Type
+* How to use it
+* What is Undefined Data Type
+* Possible Values
+* Run with html file
+
+
+                // Episode # 07
+
+TypeScript Config File
+
+* How to generate config file 
+* Use of config file
+* Convert All TS file to js together
+* Fix errors after config file
+* Common use of config
+
+tsc --init   // is commond sa tsconfig.json file create hoti h
+
+agar hamay js ki file ko ak folder ma execute karna ha to "tsconfig.json" ki file ma ["outDir": "./output",]  outDir m output ki jaga folder ka nam likh da ga or terminal ma [tsc] run karay ga then ts ki sari file os folder m create hojay gi
+
+   // ["declaration": true,] agar isy uncomment kar da ga to ya saray ts ki ak or file generate kar da ga or ya file just declaration show karay gi na ka koi data show karay gi.
+
+            // Episode # 08
+
+BigInt Data Type
+
+* what is bigint
+* when we should use it
+* Example
+* Mixing issue
+
+why Bigint?
+
+* in js and TS, number has a maximum safe integer
+* number.Max_SAFE_INTEGER = 2^53 -1
+* 9007199254740991 
+* Beyond this limit, precision issues arise.
+
+            // Episode # 09
+
+Symbol Data Type
+
+* what is symbol Data Type
+* How to use it
+* Example
+* where we can use it
+
+symbol ka liya minimum ecma script 6 cahiya jo json file m hota ha otherwise symbol declare nahi karay ga
+
+            // Episode # 10
+
+How to use TS for Input fields
+
+            // Episode # 11
+
+Array Data Type
+
+* What is Array Data Type.
+* How to use it.
+* Example.
+* Where we can use it.
+
+Array?
+* collection of same Data Type.
+* Pre-defined data type
+
+            // Episode # 12
+
+Tuple Data Type
+
+* what is Tuple Data Type.
+* Tuple VS Array.
+* Example.
+* Where we can use it.
+
+
+* A tuple is a fixed-length,
+* Ordered collection of different types,
+* Each element in a tuple has a specific type,
+
+            // Episode # 13
+
+Object Data Type
+
+* what is Object?
+* Define data type in object
+* Nested object
+* Example 
+
+            // Episode # 14
+
+Any and Unknown
+
+* what is any data type.
+* when to use any.
+* what is unknow data type.
+* Example of unknown.
+
+
+Any data type?
+* which allows a variable to hold values of any type.
+* if you are not sure about data type of vaiable you can use any.
+
+Any data type use?
+* when migrating JavaScript code to TypeScript.
+* when dealing with dynamic values from APIs.
+* when working with third-party libraries that lack type definations.
+
+Unknown Data Type
+* The unknown type in Typescript is similar to any, but it is safer because it forces type checking before performing operations on the value.
+
+                // Episode # 15
+
+Return Type in Function 
+
+            // Episode # 16
+
+Never is TypeScript
+
+            // Episode # 17
+
+Function Params Type
+
+            // Episode # 18
+
+Union Types
+
+* what is union Typpes.
+* Use union type with variable data type
+* Use union type with function return type
+* use union type with function params type
+* Type check with union type
+
+            // Episode # 19
+
+Interface
+
+* what is interface.
+* Define interface.
+* How to use interface.
+* Extend interface.
+
+AN interface is a way to define the structure of an object, function etc.
+
+            // Episode # 20
+
+Intersection Types in Typescript
+
+* What is Type.
+* Define type.
+* How to use type.
+* Difference between interface and type.
+
+* Define custom data type for object, function etc.
+
+            // Episode # 21 
+
+Intersection Types in TypeScript
+
+* what is intersection types.
+* how to use it with type.
+* how to use it with interface.
+
+intersection types allow you to combine multiple types into one
+
+            // Episode # 22
+
+Enum Data Type
+
+* what is Enum Type
+* How to define enums
+* How to use enums
+
+* A data type that allows you to define a set of named constants
+
+            // Episode # 23
+
+DOM Handling and TypeCasting
+
+* How to access DOM element.
+* Use exclamatory sign.
+* Typecasting
+
+            // Episode # 24
+
+Classes in TypeScript
+
+* what is class.
+* Example of class.
+* Define Data Type to class property and fucntions
+
+            // Episode # 25
+
+Access Modifiers
+
+* what is Access Modifiers
+* Public 
+* Private
+* Protected
+
+            // Episode # 26
+
+Inheritance in typescript
+
+* what is inheritance?
+* Example
+
+            // Episode # 27
+
+Module in TypeScript
+
+* What is modules in TS?
+* Example
+
+* What is modules?
+Self-contained unit of code that encapsulated related functionalities, such as classes, functions and variables
+            
+            // Episode # 28
+
+Getter and Setter in Typescript
+
+* what is Getter and Example.
+* What is Setter and Example.
+     
+            // Episode # 29
+
+Interface with Class
+
+            // Episode # 30
+
+Static Keyword
+
+* why static keyword?
+* Advantage of static keyword?
+* How to use static property
+* How to use static function
+* Example
+
+* why static keyword?
+* use to define static property and methods
+* memory Efficiency
+* Utility Methods
+* Global Constants
+
+            // Episode # 31
+
+Typeguard in Typescipt
+
+* What is TypeGuard.
+
+Defination: A type Guard in TypeScript is a technique used to narrow down the type of a variable within a conditional block.
+
+typeof, instanceof, Custom Type  
+
+* why use TypeGuards?
+
+Defination: __Provides better types safety  __Apply conditions with data type  __Helps TypeSript infer types automatically.
+
+* Types of TypeGuard.
+* Examples.
+
+            // Episode # 32
+
+Generic in Typescript
+
+* what is Generic in TypeScript?
+          Generics in Typescript allow you to create reusable components that work with a variety of data types while maintaining type safety.
+
+* Example
+
+            // Episode # 33
+
+keyOf in TypeScript
+
+* what is keyOf?
+          The keyOF keyword in TypeScript is used to get the keys of a type as a union of string.
+          it is primarilt used for type safety when working with objects.
+
+* Example
+* How to use object keys with keyOf?
+
+            // Episode # 34
+
+index signature in TypeScript
+
+* What is index signature.
+        * An index signature in TypeScript allows you to define objects dynamic keys while specifying the type of their values.
+        
+* How to use it with Flexible Object Shapes.
+* How to use readonly key.
+
+            // Episode # 35
+
+Utility Types in TypeScript
+
+* What is Utility Types?
+        _ In TypeScript, Utility Types are built-in types that help transform or manipulate other types in a convenient way.
+        
+__ Partial
+__ Required
+__ Readonly
+__ Pick
+
+* Example
+
+            // Episode # 36
+
+Utility Types in TypeScript
+
+* Omit 
+* Exclude 
+* Extract
+* NanNullable
+* Record
+
+            // Episode # 37
+
+NameSpace in Typescript
+
+* what is namespace ?
+* Make two name Space?
+* How to run class, functions with namespace
+* How to import namespace
+
+            // Episode # 38
+
+Decorators in TypeScript
+
+* what are decorators?
+      in typescript, decorators are a special kind of declaration that can be attached to classes, methods, properties, or parameters to modify their behavior.
+* How to use it?
+* Example with class and property

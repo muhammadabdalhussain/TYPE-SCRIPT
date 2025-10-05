@@ -1,0 +1,12 @@
+declare var num1: number;
+declare var num2: number;
+declare var num3: number;
+declare var total: number;
+declare var octal: number;
+declare var hexa: number;
+declare var binary: number;
+declare var item: number;
+declare var item2: string;
+declare var item2Converted: number;
+declare var fata: number;
+declare var data: number | string;

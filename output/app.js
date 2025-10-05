@@ -1,0 +1,13 @@
+"use strict";
+var userNamee = "Abdal Hussain";
+var age = 34;
+var college = "jinah Govt";
+var Abdal = 34;
+console.log(userNamee);
+console.log(age);
+console.log(college);
+var a = undefined;
+var numArray = [10, 20, 30];
+var x = "dj";
+var ayesha_kanwal = "She is my best friend 2022 to till now and i hope so she will still suporting me";
+console.log(ayesha_kanwal);
